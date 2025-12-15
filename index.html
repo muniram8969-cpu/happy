@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Love ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff4d6d, #ffb3c6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    color: white;
+    text-align: center;
+}
+
+#heart {
+    font-size: 80px;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+#content {
+    display: none;
+    padding: 20px;
+}
+
+img {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.8);
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 26px;
+}
+
+p {
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEART SCREEN -->
+<div id="heart">❤️</div>
+
+<!-- MAIN CONTENT -->
+<div id="content">
+    <img src="photo.jpg" alt="My Love">
+    <h1>Happy Birthday My Love ❤️</h1>
+    <p>
+        You are my smile, my happiness, my everything.<br>
+        I am so lucky to have you in my life 💕
+    </p>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.getElementById("heart").addEventListener("click", function () {
+    document.getElementById("heart").style.display = "none";
+    document.getElementById("content").style.display = "block";
+    document.getElementById("bgMusic").play();
+});
+</script>
+
+</body>
+</html>
